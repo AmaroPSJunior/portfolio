@@ -141,21 +141,22 @@ export const HomeTab: React.FC<HomeTabProps> = ({
               <p className="text-lg sm:text-xl font-bold text-slate-200 pt-1">
                 {RESUME_DATA.title}
               </p>
+              <p className="text-base sm:text-lg text-cyan-300 font-medium">{RESUME_DATA.focus}</p>
             </div>
 
             {/* Description */}
-            <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+            <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
               {RESUME_DATA.summary}
             </p>
 
             {/* Action Buttons CTA */}
             <div className="pt-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               <a
-                href="#projetos"
+                href="/curriculo"
                 className="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-sm px-6 py-3.5 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 hover:scale-[1.02] active:scale-95"
               >
-                <Zap className="w-4 h-4 fill-current" />
-                <span>Projetos Profissionais</span>
+                <Download className="w-4 h-4" />
+                <span>Ver currículo / salvar PDF</span>
               </a>
 
               <a
@@ -214,7 +215,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
 
           {/* Right Column: Avatar Frame */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full max-w-sm sm:max-w-md group">
+            <div className="relative w-full max-w-xs group">
               {/* Animated Outer Frame */}
               <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 via-blue-500 to-emerald-400 rounded-3xl blur-md opacity-40 group-hover:opacity-75 transition duration-700"></div>
 
@@ -264,8 +265,8 @@ export const HomeTab: React.FC<HomeTabProps> = ({
                   <div className="bg-slate-950/80 border border-slate-800 p-2.5 rounded-xl flex items-center gap-2">
                     <span className="text-lg">🔷</span>
                     <div>
-                      <div className="text-[11px] font-bold text-white">C# & Stack Microsoft</div>
-                      <div className="text-[10px] text-slate-400">SQL Server, Razor, MVC</div>
+                      <div className="text-[11px] font-bold text-white">Sustentação em produção</div>
+                      <div className="text-[10px] text-slate-400">Incidentes e análise de causa raiz</div>
                     </div>
                   </div>
 
@@ -290,16 +291,10 @@ export const HomeTab: React.FC<HomeTabProps> = ({
           {/* 1. Full Stack */}
           <div className="group relative py-2 lg:py-0 space-y-1 cursor-pointer">
             <div className="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono transition-transform duration-200 group-hover:scale-105">
-              Full Stack
+              5+ anos
             </div>
-            <div className="text-xs text-slate-300 font-semibold">Perfil Técnico</div>
-            <div className="text-[11px] text-slate-500">Desenvolvimento de ponta a ponta</div>
-
-                        {/* Tooltip super enxuto */}
-            <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-3 px-3 py-1.5 bg-slate-800 text-slate-200 text-[10px] font-medium rounded-md shadow-xl border border-slate-700 opacity-0 pointer-events-none group-hover:opacity-100 transition-all duration-200 z-20 whitespace-nowrap">
-              Front-end Vue.js/React/Next.js) e Back-end (Node/Java)
-              <div className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-800" />
-            </div>
+            <div className="text-sm text-slate-300 font-semibold">SolutionTrue</div>
+            <div className="text-sm text-slate-400">Sistemas em produção</div>
           </div>
 
           {/* 2. SolutionTrue */}
@@ -309,12 +304,6 @@ export const HomeTab: React.FC<HomeTabProps> = ({
             </div>
             <div className="text-xs text-slate-300 font-semibold">2020 – 2025</div>
             <div className="text-[11px] text-slate-500">E-Commerce & ERP Industrial</div>
-
-            {/* Tooltip super enxuto */}
-            <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-3 px-3 py-1.5 bg-slate-800 text-slate-200 text-[10px] font-medium rounded-md shadow-xl border border-slate-700 opacity-0 pointer-events-none group-hover:opacity-100 transition-all duration-200 z-20 whitespace-nowrap">
-              Experiência em projetos de E-commerce e Automação Industrial
-              <div className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-800" />
-            </div>
           </div>
 
           {/* 3. ADS */}
@@ -322,14 +311,8 @@ export const HomeTab: React.FC<HomeTabProps> = ({
             <div className="text-3xl sm:text-4xl font-extrabold text-blue-400 font-mono transition-transform duration-200 group-hover:scale-105">
               ADS
             </div>
-            <div className="text-xs text-slate-300 font-semibold">UNIP – Conclusão 2019</div>
+            <div className="text-xs text-slate-300 font-semibold">Estudos na UNIP</div>
             <div className="text-[11px] text-slate-500">Análise e Des. de Sistemas</div>
-
-            {/* Tooltip super enxuto */}
-            <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-3 px-3 py-1.5 bg-slate-800 text-slate-200 text-[10px] font-medium rounded-md shadow-xl border border-slate-700 opacity-0 pointer-events-none group-hover:opacity-100 transition-all duration-200 z-20 whitespace-nowrap">
-              Graduação em Análise e Desenvolvimento de Sistemas (UNIP)
-              <div className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-800" />
-            </div>
           </div>
 
           {/* 4. Scrum */}
@@ -339,12 +322,6 @@ export const HomeTab: React.FC<HomeTabProps> = ({
             </div>
             <div className="text-xs text-slate-300 font-semibold">Metodologias Ágeis</div>
             <div className="text-[11px] text-slate-500">Git, CI/CD e Código Limpo</div>
-
-            {/* Tooltip super enxuto */}
-            <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-3 px-3 py-1.5 bg-slate-800 text-slate-200 text-[10px] font-medium rounded-md shadow-xl border border-slate-700 opacity-0 pointer-events-none group-hover:opacity-100 transition-all duration-200 z-20 whitespace-nowrap">
-              Foco em entregas ágeis, qualidade de código e automação (CI/CD)
-              <div className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-slate-800" />
-            </div>
           </div>
 
 
@@ -359,7 +336,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
           </div>
           <div>
             <h2 className="text-2xl font-bold text-white">Experiência Profissional</h2>
-            <p className="text-xs text-slate-400">Histórico de atuação profissional extraído do currículo.</p>
+            <p className="text-xs text-slate-400">Histórico de atuação profissional em desenvolvimento e sustentação.</p>
           </div>
         </div>
 
@@ -379,7 +356,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
                 </span>
               </div>
 
-              <ul className="space-y-2 text-xs text-slate-300 leading-relaxed">
+              <ul className="space-y-2 text-base text-slate-300 leading-relaxed">
                 {exp.highlights.map((item, hIdx) => (
                   <li key={hIdx} className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
@@ -411,7 +388,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
           </div>
           <div>
             <h2 className="text-2xl font-bold text-white">Projetos & Atuações Profissionais</h2>
-            <p className="text-xs text-slate-400">Soluções e sistemas desenvolvidos ao longo da trajetória.</p>
+            <p className="text-xs text-slate-400">Atuações profissionais descritas sem expor código ou dados de clientes. Projetos pessoais e experimentos são apresentados separadamente.</p>
           </div>
         </div>
 
@@ -433,7 +410,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
                     {proj.title}
                   </h3>
                   <div className="text-xs font-semibold text-cyan-400/80 mt-0.5">{proj.company}</div>
-                  <p className="text-xs text-slate-400 mt-2 leading-relaxed">{proj.description}</p>
+                  <p className="text-base text-slate-300 mt-2 leading-relaxed">{proj.description}</p>
                 </div>
               </div>
 
@@ -461,7 +438,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
               <h3 className="text-base font-extrabold text-white">Projetos Pessoais</h3>
             </div>
             <p className="text-xs text-slate-300">
-              Acesse a visão técnica com o roadmap do sistema, checklist interativo, especificações e automação CI/CD.
+              Explore projetos pessoais e estudos em diferentes estágios. O roadmap registra o progresso e não indica, por si só, uma entrega concluída.
             </p>
           </div>
           <button
@@ -482,12 +459,12 @@ export const HomeTab: React.FC<HomeTabProps> = ({
           </div>
           <div>
             <h2 className="text-2xl font-bold text-white">Habilidades Técnicas</h2>
-            <p className="text-xs text-slate-400">Linguagens, frameworks, bancos de dados e ferramentas do currículo.</p>
+            <p className="text-xs text-slate-400">Tecnologias usadas profissionalmente, experiências anteriores e estudos pessoais.</p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Linguagens & Frameworks */}
+          {/* Stack profissional */}
           <div className="bg-slate-900 border border-slate-800 p-6 rounded-2xl space-y-4">
             <h3 className="text-sm font-bold text-cyan-300 uppercase tracking-wider flex items-center gap-2">
               <Code2 className="w-4 h-4" />
@@ -522,6 +499,15 @@ export const HomeTab: React.FC<HomeTabProps> = ({
               ))}
             </div>
           </div>
+          <div className="bg-slate-900 border border-slate-800 p-6 rounded-2xl space-y-3">
+            <h3 className="text-base font-bold text-slate-100">Experiências anteriores</h3>
+            <p className="text-sm text-slate-300">{RESUME_DATA.skills.previousExperience.join(" • ")}</p>
+          </div>
+          <div className="bg-slate-900 border border-slate-800 p-6 rounded-2xl space-y-3">
+            <h3 className="text-base font-bold text-slate-100">Projetos pessoais & idiomas</h3>
+            <p className="text-sm text-slate-300">{RESUME_DATA.skills.personalProjects.join(" • ")}</p>
+            <p className="text-sm text-slate-300">{RESUME_DATA.english}</p>
+          </div>
         </div>
       </section>
 
@@ -533,7 +519,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
           </div>
           <div>
             <h2 className="text-2xl font-bold text-white">Formação Acadêmica</h2>
-            <p className="text-xs text-slate-400">Graduação e cursos técnicos.</p>
+            <p className="text-xs text-slate-400">Estudos superiores e cursos técnicos.</p>
           </div>
         </div>
 
@@ -641,7 +627,7 @@ export const HomeTab: React.FC<HomeTabProps> = ({
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] text-slate-400">Endereço</div>
+                    <div className="text-[11px] text-slate-400">Localização</div>
                     <div className="text-xs font-bold text-white">{RESUME_DATA.address}</div>
                   </div>
                 </div>
