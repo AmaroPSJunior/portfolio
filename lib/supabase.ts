@@ -1,8 +1,9 @@
 import { createClient } from '@supabase/supabase-js';
 
-const rawUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://argpbtnrywifvmyjtztw.supabase.co';
+const isPreview = process.env.NEXT_PUBLIC_PORTFOLIO_PREVIEW === 'true';
+const rawUrl = isPreview ? 'https://preview.invalid' : process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://argpbtnrywifvmyjtztw.supabase.co';
 const supabaseUrl = rawUrl.replace('https://db.', 'https://');
-const supabaseAnonKey =
+const supabaseAnonKey = isPreview ? 'preview-only-no-production-access' :
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishable_-3cyrTh9HS3VAqQhIwaydw_XUpFJ8JO';
 
 const createTestSafeSupabaseClient = () => {
