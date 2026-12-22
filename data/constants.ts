@@ -15,8 +15,10 @@ export const PHASES: Phase[] = [];
 
 export const RESUME_DATA = {
   name: "Amaro Pedro da Silva Junior",
-  title: "Desenvolvedor Full Stack | Sistemas, APIs & Integrações",
-  address: "Avenida Ajarani, 409 - Vila Matilde – São Paulo/SP",
+  title: "Desenvolvedor Java Back-end / Full Stack",
+  focus: "Spring Boot • APIs REST • Sustentação em produção",
+  english: "Inglês técnico (leitura de documentação e comunicação escrita básica)",
+  address: "São Paulo/SP",
   phones: ["(11) 98278-8302"],
   whatsapp: "https://wa.me/5511982788302?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20portf%C3%B3lio",
   email: "arcamos.j@gmail.com",
@@ -25,14 +27,16 @@ export const RESUME_DATA = {
   github: "https://github.com/AmaroPSJunior",
   githubDisplay: "github.com/AmaroPSJunior",
 
-  summary: "Desenvolvedor Full Stack especializado na construção de sistemas robustos, APIs escaláveis e integrações de alta performance. Experiência com e-commerce, ERP, automação industrial e soluções corporativas.",
+  summary: "Mais de 5 anos de experiência na SolutionTrue, desenvolvendo e sustentando sistemas de e-commerce, ERP e integrações em produção. Atuação com Java 8, 11 e 17, Spring Boot, Maven, APIs REST, microsserviços, SQL e interfaces web.",
 
   skills: {
     languagesAndFrameworks: [
-      "Java", "JavaScript", "TypeScript", "C#", "PHP", "Spring Boot", "Maven", "Node.js", "Vue.js", "React", "React Native"
+      "Java 8 / 11 / 17", "Spring Boot", "Maven", "APIs REST", "Microsserviços", "SOLID", "JavaScript", "TypeScript", "Node.js", "Vue.js", "React", "React Native"
     ],
+    previousExperience: ["C# / MVC / Razor (experiência anterior)", "PHP"],
+    personalProjects: ["MongoDB", "Firebase", "Next.js"],
     databasesAndTools: [
-      "SQL Server", "MySQL", "PostgreSQL", "PL/SQL", "Git", "GitHub", "VS Code", "IntelliJ", "TFS", "Scrum"
+      "SQL", "SQL Server", "MySQL", "PostgreSQL", "PL/SQL", "Git", "GitHub", "IntelliJ", "TFS", "Scrum"
     ]
   },
 
@@ -46,10 +50,10 @@ export const RESUME_DATA = {
         "Desenvolvimento e manutenção contínua de plataformas críticas de e-commerce B2B/B2C do setor de autopeças e sistemas internos de ERP industriais.",
         "Implementação de novos fluxos de negócio como Dropshipping e integração segura de APIs de pagamentos e operadoras de cartão de crédito.",
         "Concepção de soluções e apps de automação e monitoramento de linhas de produção integrados diretamente ao sistema central.",
-        "Construção e sustentação da arquitetura técnica com Java, Spring Boot e Maven no back-end e Vue.js e TypeScript no front-end.",
-        "Gestão ativa de chamados de suporte técnico, triagem rápida, análise de causa raiz e aplicação de correções definitivas de bugs em produção."
+        "Desenvolvimento e sustentação de microsserviços e APIs REST com Java 8, 11 e 17, Spring Boot e Maven no back-end e Vue.js e TypeScript no front-end.",
+        "Sustentação em produção: triagem de chamados, análise de causa raiz de incidentes e correção de bugs."
       ],
-      technologies: ["Java", "Spring Boot", "Maven", "Vue.js", "TypeScript", "APIs de Pagamento", "Dropshipping", "ERP"]
+      technologies: ["Java 8 / 11 / 17", "Spring Boot", "Maven", "REST", "Microsserviços", "SQL", "Vue.js", "TypeScript", "E-commerce", "ERP"]
     },
     {
       role: "Desenvolvedor Full Stack (Autônomo / PJ)",
@@ -78,10 +82,10 @@ export const RESUME_DATA = {
 
   education: [
     {
-      degree: "Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)",
+      degree: "Cursei Análise e Desenvolvimento de Sistemas na UNIP",
       institution: "UNIP – Campus Dutra, São José dos Campos/SP",
-      period: "Conclusão: 07/2019",
-      type: "Graduação Superior",
+      period: "",
+      type: "Estudos superiores",
       icon: "🎓"
     },
     {
@@ -98,7 +102,7 @@ export const RESUME_DATA = {
       id: "ecommerce-solutiontrue",
       title: "Plataformas E-Commerce B2B/B2C (Setor de Autopeças)",
       company: "SolutionTrue – São Paulo/SP",
-      description: "Desenvolvimento e manutenção contínua de plataformas críticas de e-commerce B2B/B2C do setor de autopeças e sistemas internos de ERP industriais.",
+      description: "Contexto: plataformas de comércio B2B/B2C de autopeças e sistemas internos de ERP industrial. Atuação: desenvolvimento, integração e sustentação das aplicações Java e Vue em produção, incluindo triagem e correção de incidentes.",
       techs: ["Java", "Jetty Server", "Maven", "PostgreSQL", "Vue.js"],
       badge: "E-Commerce & ERP"
     },
@@ -106,7 +110,7 @@ export const RESUME_DATA = {
       id: "dropshipping-payments",
       title: "Integração de Gateway de Pagamentos & Dropshipping",
       company: "SolutionTrue – São Paulo/SP",
-      description: "Implementação de novos fluxos de negócio como Dropshipping e integração segura de APIs de pagamentos e operadoras de cartão de crédito.",
+      description: "Contexto: expansão dos fluxos de venda e pagamentos. Atuação: implementação de fluxos de dropshipping e integração de APIs de pagamentos e operadoras de cartão de crédito.",
       techs: ["Java", "Jetty Server", "Maven", "PostgreSQL", "Vue.js"],
       badge: "Fintech & Pagamentos"
     },
@@ -114,7 +118,7 @@ export const RESUME_DATA = {
       id: "industrial-automation",
       title: "Automação & Monitoramento de Linhas de Produção",
       company: "SolutionTrue – São Paulo/SP",
-      description: "Concepção de soluções e apps de automação e monitoramento de linhas de produção integrados diretamente ao sistema central.",
+      description: "Contexto: monitoramento de linhas de produção. Atuação: desenvolvimento de soluções de automação e monitoramento integradas ao sistema central.",
       techs: ["Java", "Jetty Server", "Maven", "PostgreSQL", "Vue.js"],
       badge: "Automação Industrial"
     },
@@ -138,11 +142,12 @@ export const RESUME_DATA = {
 };
 
 export const SKILLS_MATRIX: Skill[] = [
-  { name: 'Java & Spring Boot', level: 95, icon: '☕', experience: 'Java, Spring Boot, Maven, APIs escaláveis' },
-  { name: 'JavaScript & TypeScript', level: 92, icon: '⚡', experience: 'TypeScript, JavaScript, Node.js, Vue.js, React' },
-  { name: 'C# & Stack Microsoft', level: 88, icon: '🔷', experience: 'C#, SQL Server, Arquitetura MVC, Razor' },
-  { name: 'Node.js, Vue.js & React', level: 90, icon: '⚛️', experience: 'Node.js, Vue.js, React, React Native, jQuery' },
-  { name: 'Bancos de Dados SQL', level: 90, icon: '🐘', experience: 'SQL Server, MySQL, PostgreSQL, PL/SQL' },
-  { name: 'Ferramentas & Metodologias', level: 90, icon: '🛠️', experience: 'Git, GitHub, VS Code, IntelliJ, TFS, Scrum' }
+  { name: 'Java & Spring Boot', level: 'Experiência profissional', icon: '☕', experience: 'Java 8/11/17, Spring Boot, Maven, REST e microsserviços' },
+  { name: 'Sustentação em produção', level: 'Experiência profissional', icon: '🛠️', experience: 'Triagem de chamados, análise de causa raiz e correção de bugs' },
+  { name: 'Front-end & Node.js', level: 'Experiência profissional', icon: '⚛️', experience: 'TypeScript, JavaScript, Vue.js, React, React Native e Node.js' },
+  { name: 'Bancos de Dados SQL', level: 'Experiência profissional', icon: '🐘', experience: 'SQL, PostgreSQL, MySQL, SQL Server e PL/SQL' },
+  { name: 'Ferramentas & Metodologias', level: 'Experiência profissional', icon: '🔧', experience: 'Git, GitHub, IntelliJ, TFS, Scrum e SOLID' },
+  { name: 'C# & Stack Microsoft', level: 'Experiência anterior', icon: '🔷', experience: 'C#, SQL Server, arquitetura MVC e Razor' },
+  { name: 'NoSQL & Next.js', level: 'Projetos pessoais', icon: '🧪', experience: 'MongoDB, Firebase e Next.js' }
 ];
 

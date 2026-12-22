@@ -18,7 +18,7 @@ export const Header: React.FC<HeaderProps> = ({
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { label: 'Sobre', href: '#sobre' },
+    { label: 'Sobre', href: '#hero' },
     { label: 'Experiência', href: '#experiencia' },
     { label: 'Habilidades', href: '#habilidades' },
     { label: 'Projetos', href: '#projetos' },

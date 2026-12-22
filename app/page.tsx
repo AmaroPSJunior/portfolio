@@ -96,6 +96,10 @@ export default function HomePage() {
 
   // Fetch all phases, projects & site_config directly from Supabase DB via API
   const fetchDatabaseData = useCallback(async () => {
+    if (process.env.NEXT_PUBLIC_PORTFOLIO_PREVIEW === 'true') {
+      setIsLoaded(true);
+      return;
+    }
     try {
       const [resPhases, resProjects, resGithub, resConfig] = await Promise.all([
         fetch('/api/fases')
