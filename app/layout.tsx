@@ -3,8 +3,8 @@ import Script from 'next/script';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Amaro Pedro da Silva Junior | Desenvolvedor Full Stack',
-  description: 'Portfólio profissional e currículo de Amaro Pedro da Silva Junior - Desenvolvedor Full Stack especializado em E-commerce, ERPs, APIs escaláveis e automação.',
+  title: 'Amaro Pedro da Silva Junior | Desenvolvedor Java e Full Stack',
+  description: 'Portfólio profissional de Amaro Pedro da Silva Junior. Java, Spring Boot, APIs REST, microsserviços e sustentação de sistemas em produção de e-commerce e ERP.',
 };
 
 export default function RootLayout({
