@@ -166,7 +166,7 @@ export const ProductsTab: React.FC<ProductsTabProps> = ({ skillsMatrix }) => {
       <section className="space-y-4">
         <div className="border-b border-slate-800 pb-3">
           <h3 className="text-xl font-bold text-white flex items-center gap-2">
-            <span>🎯</span> Matriz Visual de Habilidades Unitárias (Skills Lab - Fase 4)
+            <span>🎯</span> Competências e contexto de experiência
           </h3>
           <p className="text-xs text-slate-400">
             Proficiência técnica e aplicações práticas do desenvolvedor Amaro Pedro da Silva Junior.
@@ -180,12 +180,7 @@ export const ProductsTab: React.FC<ProductsTabProps> = ({ skillsMatrix }) => {
                 <span className="text-sm font-bold text-white flex items-center gap-2">
                   <span>{skill.icon}</span> {skill.name}
                 </span>
-                <span className="text-xs font-mono text-cyan-400 font-bold">{skill.level}%</span>
-              </div>
-
-              {/* Level bar */}
-              <div className="w-full h-2 bg-slate-950 rounded-full overflow-hidden border border-slate-800">
-                <div className="h-full bg-cyan-500 rounded-full" style={{ width: `${skill.level}%` }}></div>
+                <span className="text-xs font-mono text-cyan-400 font-bold">{skill.level}</span>
               </div>
 
               <p className="text-xs text-slate-400 pt-1">{skill.experience}</p>
